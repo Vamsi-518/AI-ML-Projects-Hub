@@ -231,3 +231,6 @@ ollama pull mistral
 ollama pull llama2
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m streamlit run app.py
+
+Open the application locally at [http://localhost:8501](http://localhost:8501).
+

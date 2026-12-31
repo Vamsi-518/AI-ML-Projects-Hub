@@ -231,3 +231,6 @@ ollama pull mistral
 ollama pull llama2
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m streamlit run app.py
+
+
+Local Application URL: http://192.168.0.118:8501
